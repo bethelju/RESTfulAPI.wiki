@@ -1,3 +1,4 @@
+Note: A user must have a valid JWT token to make calls to lodging endpoints. Additionally, they can only directly view and manipulate lodgings that they've created themselves
 ### Create a Lodging
 _POST /lodgings_  
 Request: JSON  
