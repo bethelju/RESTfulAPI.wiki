@@ -46,7 +46,7 @@ Response Example:
     `}`  
 ***
 ### Get all guests
-_GET /guests/_  
+_GET /guests_  
 Request: URL  
 Response: JSON
 Outcome | Status Code | Notes
