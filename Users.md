@@ -1,4 +1,4 @@
-**Get all registered users**  
+### Get all registered users  
 _GET /users_  
 Request:  
 Parameters: None  
