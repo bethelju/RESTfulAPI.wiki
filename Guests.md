@@ -1,4 +1,4 @@
-### Create a new Guest
+### Create a new guest
 _POST /guests_  
 Request:  JSON  
 Name | Type | Description | Required?  
@@ -77,3 +77,60 @@ Response Example:
             `}`  
         `]`  
     `}`  
+***
+### Delete a specific guest
+_DELETE /guests/:id_  
+Request: URL  
+Response:   
+Empty if Success  
+JSON if Failure  
+Outcome | Status Code | Notes
+------- | -------|-----------
+Success | 204 No Content | N/A
+Failure | 404 Not Found | The specified guest was not found  
+***
+### Edit a specific guest (Completely) 
+_PUT /guests/:id_  
+Request: JSON  
+Name | Type | Description | Required?  
+-----|------|-------------|----------  
+f_name | String | First Name | Yes  
+l_name | String | Second Name | Yes  
+dietary_restrictions | String | Description of dietary restrictions | Yes  
+
+Request Body Example:  
+
+    `{`  
+        `f_name: "Tina",`  
+        `l_name: "Belcher",`  
+        `dietary_restrictions: "Carnivore Diet"`  
+    `}`  
+Response:  
+Empty if success  
+JSON if failure 
+Outcome | Status Code | Notes
+------- | -------|-----------
+Success | 201 Created | N/A
+Failure | 400 Bad Request | If request is missing property
+***
+### Edit a specific guest (Partially) 
+_PATCH /guests/:id_  
+Request: JSON  
+Name | Type | Description | Required?  
+-----|------|-------------|----------  
+f_name | String | First Name | No  
+l_name | String | Second Name | No  
+dietary_restrictions | String | Description of dietary restrictions | No  
+
+Request Body Example:  
+
+    `{`  
+        `f_name: "Louise",`   
+    `}`  
+Response:  
+Empty if success  
+JSON if failure 
+Outcome | Status Code | Notes
+------- | -------|-----------
+Success | 201 Created | N/A
+Failure | 400 Bad Request | If all properties missing  
