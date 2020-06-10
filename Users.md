@@ -1,7 +1,6 @@
 ### Get all registered users  
 _GET /users_  
-Request:  
-Parameters: None  
+Request: URL  
 Response:    
 Outcome | Status Code
 ------------ | -------------
